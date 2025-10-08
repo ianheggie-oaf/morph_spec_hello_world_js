@@ -1,8 +1,9 @@
 {
   "engines": {
-    "node": "4.2.6"
+    "node": "16.x"
   },
   "dependencies": {
-    "sqlite3": "4.2.0"
+    "sqlite3": "^5.1.6"
   }
 }
+
